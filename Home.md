@@ -2,7 +2,7 @@ Welcome to the TactileCheck wiki!
 
 # Header 1, TactileCheck #
 
-# Header 2,Tactile check template #word 2013 #VBA #docm ##
+## Header 2,Tactile check template #word 2013 #VBA #docm ##
 
 This word template is used during my masterthesis research. to start with, I am not a profesional software developper just an enthosiastic trail and error get thing working code creator. The script is intended to annotate weak and strong phrases in the text 'body' The phrases are loaded from 2 tables in the template Expansion of the tables to accomodate more phrases (row) or categories (column) is possible
 
